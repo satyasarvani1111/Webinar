@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Verse | The Musical Kingdom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game-container">
+
+    <section id="introScreen" class="screen intro-screen">
+        <div class="opening-overlay">
+            <p class="subtitle">AN ANCIENT MUSICAL ADVENTURE</p>
+            <h1>WELCOME TO MUSIC VERSE</h1>
+            <p class="tagline">The Greatest Musical Adventure Begins Here</p>
+            <p class="opening-description">A kingdom filled with music, mysteries and challenges is waiting for you.</p>
+            <button id="startButton" class="main-button">ENTER THE KINGDOM</button>
+            <p class="opening-footer">FIVE CHAMBERS • ONE MUSICAL MISSION</p>
+        </div>
+    </section>
+
+    <section id="welcomeScreen" class="screen" hidden>
+        <header class="screen-heading">
+            <p class="subtitle">YOUR ADVENTURE BEGINS</p>
+            <h2>MEET THE PRINCE</h2>
+        </header>
+        <div class="character-intro-scene">
+            <img src="assets/images/prince.png" alt="The Prince" class="intro-prince">
+            <div class="character-name">THE PRINCE</div>
+        </div>
+        <div class="dialogue-box">
+            <div class="dialogue-heading"><span class="dialogue-icon">♛</span><strong>PRINCE</strong></div>
+            <p>Hi! I'm a beginner in Indian classical music. I want to complete my certification in Indian classical music. Can you help me achieve my dream?</p>
+        </div>
+        <div class="choice-buttons">
+            <button id="yesButton" class="main-button">YES! LET'S GO</button>
+            <button id="noButton" class="secondary-button">NO</button>
+        </div>
+    </section>
+
+    <section id="stageMapScreen" class="screen" hidden>
+        <header class="screen-heading">
+            <p class="subtitle">YOUR MUSICAL MISSION</p>
+            <h2>THE FIVE CHAMBERS</h2>
+        </header>
+        <div class="map-prince-scene">
+            <img src="assets/images/prince.png" alt="Prince" class="map-prince">
+            <div class="map-dialogue">
+                <strong>PRINCE SAYS</strong>
+                <p id="mapDialogue">My musical journey begins here! I must pass through five challenging chambers. Each guardian will test my musical knowledge. Let's begin!</p>
+            </div>
+        </div>
+        <div class="stage-list">
+            <div class="stage-card unlocked" id="stageCard1">
+                <span class="stage-number">01</span>
+                <div class="stage-info"><strong>THE SWARA GATE</strong><small>Discover the seven swaras</small></div>
+                <span class="stage-status" id="stageStatus1">UNLOCKED</span>
+            </div>
+            <div class="stage-card locked" id="stageCard2">
+                <span class="stage-number">02</span>
+                <div class="stage-info"><strong>THE RAGA CHAMBER</strong><small>Explore melodies and ragas</small></div>
+                <span class="stage-status" id="stageStatus2">LOCKED</span>
+            </div>
+            <div class="stage-card locked" id="stageCard3">
+                <span class="stage-number">03</span>
+                <div class="stage-info"><strong>THE TALA BRIDGE</strong><small>Discover rhythm and beats</small></div>
+                <span class="stage-status" id="stageStatus3">LOCKED</span>
+            </div>
+            <div class="stage-card locked" id="stageCard4">
+                <span class="stage-number">04</span>
+                <div class="stage-info"><strong>THE COMPOSER'S VAULT</strong><small>Decode hidden musical clues</small></div>
+                <span class="stage-status" id="stageStatus4">LOCKED</span>
+            </div>
+            <div class="stage-card locked" id="stageCard5">
+                <span class="stage-number">05</span>
+                <div class="stage-info"><strong>THE FINAL CONCERT</strong><small>Complete the musical mission</small></div>
+                <span class="stage-status" id="stageStatus5">LOCKED</span>
+            </div>
+        </div>
+        <button id="enterStageButton" class="main-button">ENTER THE SWARA GATE</button>
+    </section>
+
+    <section id="gameScreen" class="screen" hidden>
+        <header class="stage-heading">
+            <p class="subtitle" id="stageEyebrow">CHAMBER 01</p>
+            <h2 id="stageTitle">THE SWARA GATE</h2>
+            <p id="stageDescription">Unlock the gate. Discover the seven swaras.</p>
+        </header>
+        <div class="game-status">
+            <span id="stageNumber">STAGE 1 OF 5</span>
+            <span id="questionProgress">QUESTION 1 OF 3</span>
+        </div>
+        <div class="battle-scene">
+            <div class="character prince-character">
+                <img src="assets/images/prince.png" alt="Prince">
+                <small>PRINCE</small>
+            </div>
+            <div class="character soldier-character" id="soldier">
+                <img src="assets/images/guardian.png" alt="Guardian">
+                <small>GUARDIAN</small>
+            </div>
+        </div>
+        <div class="question-panel">
+            <p class="question-label" id="questionLabel">THE GUARDIAN CHALLENGES YOU</p>
+            <h3 id="questionText"></h3>
+            <div id="answerOptions" class="answer-options"></div>
+        </div>
+    </section>
+
+    <div id="feedbackOverlay" class="feedback-overlay" hidden>
+        <div class="feedback-card">
+            <div class="feedback-decoration">✦</div>
+            <h1 id="feedbackTitle"></h1>
+            <p id="feedbackText"></p>
+            <button id="feedbackButton" class="main-button"></button>
+        </div>
+    </div>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>
